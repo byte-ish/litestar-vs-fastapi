@@ -192,3 +192,12 @@ are marked `[unverified]`.
 [5] litestar-org/litestar — GitHub API + PyPI — version 2.24.0, ~8,346 stars, MIT, multi-maintainer community org — accessed 2026-07-21
 [6] fastapi/fastapi — GitHub API + FastAPI release notes — version 0.139.2 (still 0.x), ~100,716 stars — accessed 2026-07-21
 [7] "Partnering with FastAPI Labs" — Sequoia Capital; fastapicloud.com — FastAPI Labs funding, FastAPI Cloud — accessed 2026-07-21
+
+---
+
+## License
+
+This comparison document is licensed under the
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE) license —
+you're free to share and adapt it, including commercially, as long as you give
+appropriate credit. © 2026 byte-ish.
