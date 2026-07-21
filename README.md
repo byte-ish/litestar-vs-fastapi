@@ -8,7 +8,7 @@ host LLM/agent workloads (streaming chat, tool servers, MCP endpoints).*
 > Python ASGI framework, formerly Starlite) — the only reading that makes sense
 > paired against FastAPI. If you meant something else, say so.
 
-**Rating legend:** ●●● strong · ●●○ adequate · ●○○ weak · — n/a
+**Rating legend:** ●●● (5) strong · ●●◐ (4) good · ●●○ (3) adequate · ●◐○ (2) limited · ●○○ (1) weak · — n/a
 **Versions compared:** Litestar 2.24.0 (released 2026-06-11) [verified 2026-07-21] ·
 FastAPI 0.139.2 (released 2026-07-16) [verified 2026-07-21]
 
@@ -42,11 +42,11 @@ workloads are bound by LLM latency, not the web layer.*
 | AI/agent ecosystem fit | 22 | ●●● (5) | ●●○ (3) | LangGraph/OpenAI-SDK/MCP templates target FastAPI [1][2]; Litestar supports the primitives (SSE, async, DI) but little pre-built |
 | General ecosystem & integrations | 15 | ●●● (5) | ●●○ (3) | FastAPI has a package for everything; Litestar smaller but curated [3] |
 | Performance | 12 | ●●○ (3) | ●●● (5) | Litestar uses msgspec, ~an order of magnitude faster serialization than Pydantic [approx][3][4] |
-| DX & large-app architecture | 12 | ●●○ (4) | ●●○ (4) | FastAPI faster to start; Litestar cleaner DI & structure at scale [3] — genuine tie |
+| DX & large-app architecture | 12 | ●●◐ (4) | ●●◐ (4) | FastAPI faster to start; Litestar cleaner DI & structure at scale [3] — genuine tie |
 | Built-in features (batteries) | 10 | ●●○ (3) | ●●● (5) | Litestar ships DI, JWT auth, rate limiting, SQLAlchemy plugin, stores out of the box [3] |
-| Maturity, adoption & talent | 12 | ●●● (5) | ●○○ (2) | FastAPI ~100.7k stars; Litestar ~8.3k [verified 2026-07-21][5] — far larger hiring pool |
+| Maturity, adoption & talent | 12 | ●●● (5) | ●◐○ (2) | FastAPI ~100.7k stars; Litestar ~8.3k [verified 2026-07-21][5] — far larger hiring pool |
 | Docs & community/support | 8 | ●●● (5) | ●●○ (3) | FastAPI docs are best-in-class; Litestar's are good but smaller community |
-| Governance & longevity | 9 | ●●○ (4) | ●●○ (4) | Different risk shapes (see below) — close |
+| Governance & longevity | 9 | ●●◐ (4) | ●●◐ (4) | Different risk shapes (see below) — close |
 | **Weighted total** | **100** | **87.0** | **70.6** | |
 
 The 16-point gap is driven almost entirely by the three ecosystem/adoption rows
@@ -66,7 +66,7 @@ to single digits — the "pure high-throughput API, no agents" scenario.
 | Open issues | ~86 [verified] | ~295 [verified] |
 | Validation/serialization | Pydantic v2 | msgspec (validate-on-decode) |
 | Governance | FastAPI Labs (Sequoia-backed), creator-led [7] | multi-maintainer community org [5] |
-| Python support | 3.8+ | 3.8–3.14 [verified] |
+| Python support | 3.10+ [verified] | 3.8–3.14 [verified] |
 
 ## Deep dive
 
@@ -174,6 +174,9 @@ throughput-bound slice of the workload — and only there.
 - Secondary articles cite **stale star counts** (5,900 for Litestar, 80,000 for
   FastAPI); the live figures above are ~8.3k and ~100.7k [5]. Treat any
   third-party "adoption" number as needing a live check.
+- **Python floor differs:** FastAPI now requires **Python ≥3.10** [verified],
+  while Litestar still supports **3.8+** [verified]. If you're pinned to an older
+  interpreter on legacy infrastructure, Litestar is the more portable choice.
 
 ## Methodology & sources
 
