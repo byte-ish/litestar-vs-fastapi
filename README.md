@@ -13,8 +13,6 @@
 >
 > **Confidence:** High for agent-focused work. Medium for a pure high-throughput API with no agent component.
 
-> **A note on the name:** "litespark" in the original request is read here as **Litestar** (the Python ASGI framework, formerly Starlite), the only reading that fits a comparison against FastAPI.
-
 ---
 
 ## Contents
